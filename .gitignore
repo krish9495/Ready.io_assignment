@@ -1,0 +1,11 @@
+# Spark / Hadoop temp
+spark-warehouse/
+__pycache__/
+*.pyc
+
+# Large model files (optional)
+model/
+
+# OS files
+.DS_Store
+Thumbs.db
